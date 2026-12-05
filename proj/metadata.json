@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix CodedStrong Space Simulator",
+  "description": "Interactive platform comparing Earth\u0027s geological analogs with Mars and the Moon through professional 3D planetary exploration tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
